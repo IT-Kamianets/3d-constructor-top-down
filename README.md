@@ -7,7 +7,7 @@ The camera and controls for this style are not built yet; [AGENTS.md](AGENTS.md)
 ## Start
 
 1. Clone this repository under your game's name.
-2. Open it in Unity Hub with Unity 6000.6: it is an empty Universal 3D project.
+2. Open it in Unity Hub with Unity 6000.7: it is an empty Universal 3D project.
 3. Follow [AGENTS.md](AGENTS.md): add the engine packages, build the game. Hand it to your AI agent, or follow it yourself.
 
 Engine packages for this style: `3d-unity-core`, `3d-unity-scene`, `3d-unity-input`, `3d-unity-character`, `3d-unity-assets`, `3d-unity-audio`.
